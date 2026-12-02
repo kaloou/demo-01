@@ -1,10 +1,10 @@
 {
   // Doit être EXACTEMENT le nom du Worker dans le dashboard, sinon le build échoue
-  "name": "NOM_DU_WORKER",
+  "name": "demo-1",
   "main": "worker.js",
   "compatibility_date": "2025-11-01",
   "d1_databases": [
     // database_id : D1 → demo-db → ID affiché en haut de la page
-    { "binding": "DB", "database_name": "demo-db", "database_id": "ID_DE_LA_BASE" }
+    { "binding": "DB", "database_name": "demo-db1", "database_id": "0e3ab5e3-4f76-4d2e-ab33-3b2c34e6f849" }
   ]
 }
